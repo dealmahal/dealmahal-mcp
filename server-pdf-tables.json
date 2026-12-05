@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.dealmahal/pdf-tables",
+  "title": "DealMahal PDF Table Extractor",
+  "description": "Turn tables in PDFs, scans and invoices into clean rows for Excel, CSV or JSON",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/dealmahal/pdf-table-extractor",
+  "repository": {
+    "url": "https://github.com/dealmahal/dealmahal-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=dealmahal/pdf-table-extractor",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Your Apify API token, written as 'Bearer <apify-api-token>'. A free Apify account works. Get the token at https://console.apify.com/settings/integrations",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
