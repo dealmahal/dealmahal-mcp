@@ -22,6 +22,15 @@ Both servers run on the official [Apify MCP server](https://mcp.apify.com). You 
 
 Paid Apify plans get lower prices. Every jobs tool has a free `countOnly` preview, and the PDF tool has a free dry run. Failed runs and bad input are not charged.
 
+## Free sample data (no sign-up)
+
+| File | What it is |
+|---|---|
+| [us-salaries-from-job-postings-2026-12.csv](us-salaries-from-job-postings-2026-12.csv) | Pay benchmarks for 10 common US roles from 11,800 job postings that publish a yearly range (25th percentile, median, 75th percentile, postings, companies). Open jobs as of 5 Dec 2026. |
+| [us-companies-hiring-now-2026-12-sample.csv](us-companies-hiring-now-2026-12-sample.csv) | The 100 US companies with the most open roles: careers page, website where known, jobs posted in the last 7 and 30 days, hiring score, top locations and teams. As of 5 Dec 2026. |
+
+Method: midpoint of each published pay range, only postings that publish pay, at least 3 companies per row, duplicates merged, nothing estimated.
+
 ## Connect in 2 minutes
 
 You need an Apify API token. Create a free account at [apify.com](https://apify.com), then copy the token from [Console > Settings > API & Integrations](https://console.apify.com/settings/integrations).
