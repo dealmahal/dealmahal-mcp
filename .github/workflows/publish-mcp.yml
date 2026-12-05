@@ -1,0 +1,38 @@
+name: Publish to MCP Registry
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - name: Get the files
+        uses: actions/checkout@v5
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: "stable"
+
+      - name: Install the official MCP publisher
+        run: go install github.com/modelcontextprotocol/registry/cmd/publisher@v1.8.21
+
+      - name: Check both listing files
+        run: |
+          publisher validate server-hiring-data.json
+          publisher validate server-pdf-tables.json
+
+      - name: Log in with this repository's GitHub identity
+        run: publisher login github-oidc
+
+      - name: Publish both listings
+        run: |
+          publisher publish server-hiring-data.json
+          publisher publish server-pdf-tables.json
