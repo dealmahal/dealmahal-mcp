@@ -1,0 +1,15 @@
+role,country,currency,period,postings,companies,p25,median,p75
+software engineer,US,USD,year,4748,950,176800,210000,248100
+account executive,US,USD,year,2347,707,117500,156875,245000
+product manager,US,USD,year,1465,639,170000,200000,230000
+designer,US,USD,year,822,451,110762,167500,205994
+marketing manager,US,USD,year,617,381,130000,157500,182400
+machine learning,US,USD,year,496,204,200000,238000,277500
+customer success,US,USD,year,483,303,114857,140000,175000
+data scientist,US,USD,year,375,203,155000,190000,220500
+data engineer,US,USD,year,298,202,150250,180500,209875
+devops,US,USD,year,149,89,150000,173500,200500
+software engineer,US,USD,hour,63,36,40,46,63
+designer,US,USD,hour,31,17,22,27,65
+machine learning,US,USD,hour,13,5,52,70,70
+product manager,US,USD,hour,12,7,75,78,79
